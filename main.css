@@ -1,0 +1,19 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 135px;
+    background: #74C69D;
+
+}
+.links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+ 
+  
+}
+a{
+       text-decoration: none;
+       color: white;
+}
